@@ -4,8 +4,6 @@ Este proyecto es una aplicación desarrollada con React. Proporciona un listado 
 
 ## Manuales
 
-- [Manual de instalación](https://github.com/Alejandra-Villalobos/ClientTrack/wiki/Manual-de-instalación)
-
 - [Manual de usuario](https://github.com/Alejandra-Villalobos/ClientTrack/wiki/Manual-de-usuario)
 
 - [Manual técnico](https://github.com/Alejandra-Villalobos/ClientTrack/wiki/Manual-técnico)
